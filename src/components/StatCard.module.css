@@ -1,0 +1,33 @@
+.card {
+  background: var(--surface-2);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.accent {
+  background: var(--purple-600);
+}
+
+.val {
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--purple-900);
+  line-height: 1.1;
+}
+
+.accent .val {
+  color: var(--purple-50);
+}
+
+.lbl {
+  font-size: 11px;
+  color: var(--purple-600);
+  font-weight: 500;
+}
+
+.accent .lbl {
+  color: var(--purple-200);
+}
